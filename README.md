@@ -99,6 +99,10 @@ chmod +x rmtree
 └── To Do [d1a44483-3023-4b16-b677-ea75211252ca]
 ```
 
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/rmtree](https://support.scottlabs.io/p/rmtree).
+
 ## License
 Copyright (C) 2025 Mitchell Scott
 
